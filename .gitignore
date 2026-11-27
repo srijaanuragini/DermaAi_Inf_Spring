@@ -1,0 +1,39 @@
+# ==============================================================================
+# DermAI Git Ignore Rules
+# ==============================================================================
+
+# Python Virtual Environments & Bytecode
+.venv/
+venv/
+ENV/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Node & Frontend Build Artifacts
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Large Datasets (Images & Raw Archive folders)
+Padufes/imgs_part_1/
+Padufes/imgs_part_2/
+Padufes/imgs_part_3/
+
+# Large Binary PyTorch Model Weights (>10MB)
+artifacts/models/*.pt
+
+# Local Databases and Storage runtime files
+*.sqlite
+*.sqlite3
+backend/database.sqlite
+backend/storage/uploads/
+backend/storage/preprocessed/
+backend/storage/heatmaps/
+backend/storage/reports/
+
+# Caches & Logs
+.pytest_cache/
+.matplotlib/
+.matplotlib_cache/
+*.log

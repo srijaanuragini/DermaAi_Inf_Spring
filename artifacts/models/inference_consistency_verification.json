@@ -1,0 +1,319 @@
+{
+  "verification_status": "PASSED",
+  "total_verified_images": 6,
+  "model_checkpoint": "mobilenet_v3_large_best.pt",
+  "verified_records": [
+    {
+      "image_id": "PAT_1516_1765_530.png",
+      "ground_truth_class": "NEV",
+      "raw_input_dimensions": [
+        1089,
+        1089
+      ],
+      "channel_format": "RGB (3-channel)",
+      "preprocessing_applied": {
+        "target_dimensions": [
+          224,
+          224
+        ],
+        "blur_laplacian_score": 14.41,
+        "aspect_ratio": 1.0,
+        "normalization": "ImageNet Z-Score (mean=[0.485, 0.456, 0.406], std=[0.229, 0.224, 0.225])"
+      },
+      "checkpoint_used": "mobilenet_v3_large_best.pt",
+      "model_version": "mobilenet_v3_large-ep1",
+      "predicted_class": "NEV",
+      "predicted_class_name": "Melanocytic Nevus",
+      "confidence_score": 0.8459,
+      "confidence_percentage": "84.59%",
+      "calibrated_confidence": 0.6545,
+      "calibrated_confidence_percentage": "65.45%",
+      "temperature": 1.5367,
+      "top_3_predictions": [
+        {
+          "rank": 1,
+          "class_name": "NEV",
+          "full_name": "Melanocytic Nevus",
+          "score": 0.8459,
+          "percentage": "84.59%"
+        },
+        {
+          "rank": 2,
+          "class_name": "MEL",
+          "full_name": "Melanoma",
+          "score": 0.0634,
+          "percentage": "6.34%"
+        },
+        {
+          "rank": 3,
+          "class_name": "SEK",
+          "full_name": "Seborrheic Keratosis",
+          "score": 0.0632,
+          "percentage": "6.32%"
+        }
+      ],
+      "inference_status": "COMPLETED",
+      "timestamp": "2026-11-17T12:38:56.967519+00:00"
+    },
+    {
+      "image_id": "PAT_875_1668_588.png",
+      "ground_truth_class": "BCC",
+      "raw_input_dimensions": [
+        905,
+        904
+      ],
+      "channel_format": "RGB (3-channel)",
+      "preprocessing_applied": {
+        "target_dimensions": [
+          224,
+          224
+        ],
+        "blur_laplacian_score": 32.67,
+        "aspect_ratio": 1.001,
+        "normalization": "ImageNet Z-Score (mean=[0.485, 0.456, 0.406], std=[0.229, 0.224, 0.225])"
+      },
+      "checkpoint_used": "mobilenet_v3_large_best.pt",
+      "model_version": "mobilenet_v3_large-ep1",
+      "predicted_class": "NEV",
+      "predicted_class_name": "Melanocytic Nevus",
+      "confidence_score": 0.5906,
+      "confidence_percentage": "59.06%",
+      "calibrated_confidence": 0.4477,
+      "calibrated_confidence_percentage": "44.77%",
+      "temperature": 1.5367,
+      "top_3_predictions": [
+        {
+          "rank": 1,
+          "class_name": "NEV",
+          "full_name": "Melanocytic Nevus",
+          "score": 0.5906,
+          "percentage": "59.06%"
+        },
+        {
+          "rank": 2,
+          "class_name": "BCC",
+          "full_name": "Basal Cell Carcinoma",
+          "score": 0.1899,
+          "percentage": "18.99%"
+        },
+        {
+          "rank": 3,
+          "class_name": "SCC",
+          "full_name": "Squamous Cell Carcinoma",
+          "score": 0.1551,
+          "percentage": "15.51%"
+        }
+      ],
+      "inference_status": "COMPLETED",
+      "timestamp": "2026-11-17T12:38:57.159287+00:00"
+    },
+    {
+      "image_id": "PAT_805_1517_154.png",
+      "ground_truth_class": "SCC",
+      "raw_input_dimensions": [
+        303,
+        303
+      ],
+      "channel_format": "RGB (3-channel)",
+      "preprocessing_applied": {
+        "target_dimensions": [
+          224,
+          224
+        ],
+        "blur_laplacian_score": 55.28,
+        "aspect_ratio": 1.0,
+        "normalization": "ImageNet Z-Score (mean=[0.485, 0.456, 0.406], std=[0.229, 0.224, 0.225])"
+      },
+      "checkpoint_used": "mobilenet_v3_large_best.pt",
+      "model_version": "mobilenet_v3_large-ep1",
+      "predicted_class": "ACK",
+      "predicted_class_name": "Actinic Keratosis",
+      "confidence_score": 0.3298,
+      "confidence_percentage": "32.98%",
+      "calibrated_confidence": 0.2753,
+      "calibrated_confidence_percentage": "27.53%",
+      "temperature": 1.5367,
+      "top_3_predictions": [
+        {
+          "rank": 1,
+          "class_name": "ACK",
+          "full_name": "Actinic Keratosis",
+          "score": 0.3298,
+          "percentage": "32.98%"
+        },
+        {
+          "rank": 2,
+          "class_name": "NEV",
+          "full_name": "Melanocytic Nevus",
+          "score": 0.253,
+          "percentage": "25.30%"
+        },
+        {
+          "rank": 3,
+          "class_name": "SCC",
+          "full_name": "Squamous Cell Carcinoma",
+          "score": 0.2133,
+          "percentage": "21.33%"
+        }
+      ],
+      "inference_status": "COMPLETED",
+      "timestamp": "2026-11-17T12:38:57.210060+00:00"
+    },
+    {
+      "image_id": "PAT_868_1657_698.png",
+      "ground_truth_class": "ACK",
+      "raw_input_dimensions": [
+        476,
+        476
+      ],
+      "channel_format": "RGB (3-channel)",
+      "preprocessing_applied": {
+        "target_dimensions": [
+          224,
+          224
+        ],
+        "blur_laplacian_score": 2829.29,
+        "aspect_ratio": 1.0,
+        "normalization": "ImageNet Z-Score (mean=[0.485, 0.456, 0.406], std=[0.229, 0.224, 0.225])"
+      },
+      "checkpoint_used": "mobilenet_v3_large_best.pt",
+      "model_version": "mobilenet_v3_large-ep1",
+      "predicted_class": "SEK",
+      "predicted_class_name": "Seborrheic Keratosis",
+      "confidence_score": 0.4605,
+      "confidence_percentage": "46.05%",
+      "calibrated_confidence": 0.3485,
+      "calibrated_confidence_percentage": "34.85%",
+      "temperature": 1.5367,
+      "top_3_predictions": [
+        {
+          "rank": 1,
+          "class_name": "SEK",
+          "full_name": "Seborrheic Keratosis",
+          "score": 0.4605,
+          "percentage": "46.05%"
+        },
+        {
+          "rank": 2,
+          "class_name": "NEV",
+          "full_name": "Melanocytic Nevus",
+          "score": 0.1908,
+          "percentage": "19.08%"
+        },
+        {
+          "rank": 3,
+          "class_name": "MEL",
+          "full_name": "Melanoma",
+          "score": 0.1579,
+          "percentage": "15.79%"
+        }
+      ],
+      "inference_status": "COMPLETED",
+      "timestamp": "2026-11-17T12:38:57.510407+00:00"
+    },
+    {
+      "image_id": "PAT_544_3299_671.png",
+      "ground_truth_class": "SEK",
+      "raw_input_dimensions": [
+        1322,
+        1322
+      ],
+      "channel_format": "RGB (3-channel)",
+      "preprocessing_applied": {
+        "target_dimensions": [
+          224,
+          224
+        ],
+        "blur_laplacian_score": 31.89,
+        "aspect_ratio": 1.0,
+        "normalization": "ImageNet Z-Score (mean=[0.485, 0.456, 0.406], std=[0.229, 0.224, 0.225])"
+      },
+      "checkpoint_used": "mobilenet_v3_large_best.pt",
+      "model_version": "mobilenet_v3_large-ep1",
+      "predicted_class": "BCC",
+      "predicted_class_name": "Basal Cell Carcinoma",
+      "confidence_score": 0.3111,
+      "confidence_percentage": "31.11%",
+      "calibrated_confidence": 0.2555,
+      "calibrated_confidence_percentage": "25.55%",
+      "temperature": 1.5367,
+      "top_3_predictions": [
+        {
+          "rank": 1,
+          "class_name": "BCC",
+          "full_name": "Basal Cell Carcinoma",
+          "score": 0.3111,
+          "percentage": "31.11%"
+        },
+        {
+          "rank": 2,
+          "class_name": "SCC",
+          "full_name": "Squamous Cell Carcinoma",
+          "score": 0.1818,
+          "percentage": "18.18%"
+        },
+        {
+          "rank": 3,
+          "class_name": "NEV",
+          "full_name": "Melanocytic Nevus",
+          "score": 0.169,
+          "percentage": "16.90%"
+        }
+      ],
+      "inference_status": "COMPLETED",
+      "timestamp": "2026-11-17T12:38:57.801956+00:00"
+    },
+    {
+      "image_id": "PAT_995_1867_5.png",
+      "ground_truth_class": "MEL",
+      "raw_input_dimensions": [
+        878,
+        879
+      ],
+      "channel_format": "RGB (3-channel)",
+      "preprocessing_applied": {
+        "target_dimensions": [
+          224,
+          224
+        ],
+        "blur_laplacian_score": 26.15,
+        "aspect_ratio": 0.999,
+        "normalization": "ImageNet Z-Score (mean=[0.485, 0.456, 0.406], std=[0.229, 0.224, 0.225])"
+      },
+      "checkpoint_used": "mobilenet_v3_large_best.pt",
+      "model_version": "mobilenet_v3_large-ep1",
+      "predicted_class": "NEV",
+      "predicted_class_name": "Melanocytic Nevus",
+      "confidence_score": 0.472,
+      "confidence_percentage": "47.20%",
+      "calibrated_confidence": 0.4101,
+      "calibrated_confidence_percentage": "41.01%",
+      "temperature": 1.5367,
+      "top_3_predictions": [
+        {
+          "rank": 1,
+          "class_name": "NEV",
+          "full_name": "Melanocytic Nevus",
+          "score": 0.472,
+          "percentage": "47.20%"
+        },
+        {
+          "rank": 2,
+          "class_name": "MEL",
+          "full_name": "Melanoma",
+          "score": 0.4189,
+          "percentage": "41.89%"
+        },
+        {
+          "rank": 3,
+          "class_name": "SEK",
+          "full_name": "Seborrheic Keratosis",
+          "score": 0.0901,
+          "percentage": "9.01%"
+        }
+      ],
+      "inference_status": "COMPLETED",
+      "timestamp": "2026-11-17T12:38:58.001757+00:00"
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "experiment_name": "config_b_lr_15e3",
+  "model_name": "resnet18",
+  "total_epochs_trained": 4,
+  "best_epoch": 2,
+  "best_score": 1.1625049259351647,
+  "early_stopping_triggered": true,
+  "monitored_metric": "val_loss",
+  "total_time_seconds": 412.64,
+  "hyperparameters": {
+    "initial_learning_rate": 0.0015,
+    "weight_decay": 0.01,
+    "batch_size": 32,
+    "num_epochs": 6,
+    "warmup_epochs": 1,
+    "early_stopping_patience": 2,
+    "early_stopping_min_delta": 0.005,
+    "lr_scheduler_factor": 0.5,
+    "lr_scheduler_patience": 1,
+    "use_class_weights": true,
+    "seed": 42
+  },
+  "history": {
+    "epoch": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "train_loss": [
+      1.7476346792087116,
+      1.412346795229085,
+      0.9229137992325446,
+      0.791252518900438
+    ],
+    "train_acc": [
+      0.28899937849596025,
+      0.48353014294592916,
+      0.6264760720944687,
+      0.6457426973275326
+    ],
+    "val_loss": [
+      1.4989582676818405,
+      1.1625049259351647,
+      1.4999341950900313,
+      1.247282057914181
+    ],
+    "val_accuracy": [
+      0.336231884057971,
+      0.39420289855072466,
+      0.47246376811594204,
+      0.518840579710145
+    ],
+    "val_balanced_accuracy": [
+      0.3924088675174746,
+      0.5591574809026615,
+      0.45798900431333234,
+      0.5095496291803651
+    ],
+    "val_macro_f1": [
+      0.30508562259656524,
+      0.43832370504958945,
+      0.4044431129859318,
+      0.43805037232321115
+    ],
+    "val_weighted_f1": [
+      0.36241970476447666,
+      0.4111229923539346,
+      0.457184230912906,
+      0.5287685716596969
+    ],
+    "learning_rate": [
+      0.0015,
+      0.00075,
+      0.00075,
+      0.00075
+    ],
+    "checkpoint_saved": [
+      true,
+      true,
+      false,
+      false
+    ],
+    "patience_counter": [
+      0,
+      0,
+      1,
+      2
+    ]
+  }
+}

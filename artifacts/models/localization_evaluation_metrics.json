@@ -1,0 +1,39 @@
+{
+  "model_name": "mobilenet_v3_large",
+  "checkpoint": "mobilenet_v3_large_best.pt",
+  "total_evaluated_samples": 344,
+  "overall_mean_energy_inside_box": 0.7138,
+  "overall_mean_area_ratio": 0.3592,
+  "per_class_localization_metrics": {
+    "ACK": {
+      "num_samples": 108,
+      "mean_energy_inside_box": 0.6751,
+      "mean_area_ratio": 0.4229
+    },
+    "BCC": {
+      "num_samples": 127,
+      "mean_energy_inside_box": 0.7754,
+      "mean_area_ratio": 0.3632
+    },
+    "MEL": {
+      "num_samples": 8,
+      "mean_energy_inside_box": 0.7206,
+      "mean_area_ratio": 0.3184
+    },
+    "NEV": {
+      "num_samples": 38,
+      "mean_energy_inside_box": 0.6981,
+      "mean_area_ratio": 0.2877
+    },
+    "SCC": {
+      "num_samples": 29,
+      "mean_energy_inside_box": 0.7583,
+      "mean_area_ratio": 0.3032
+    },
+    "SEK": {
+      "num_samples": 34,
+      "mean_energy_inside_box": 0.5845,
+      "mean_area_ratio": 0.2796
+    }
+  }
+}

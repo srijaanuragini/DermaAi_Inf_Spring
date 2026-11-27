@@ -1,0 +1,83 @@
+{
+  "model_metadata": {
+    "model_name": "mobilenet_v3_large",
+    "model_version": "mobilenet_v3_large-v1.0.0",
+    "checkpoint_filename": "mobilenet_v3_large_best.pt",
+    "checkpoint_sha256": "9a9894a8f47bbaab9c0290f8d6fdef8e1fb8f35653bedf15794c21b50943a0ef",
+    "checkpoint_size_bytes": 17050863,
+    "framework": "PyTorch 2.15.0",
+    "created_at": "2026-11-16T15:16:05Z"
+  },
+  "architecture": {
+    "backbone": "MobileNetV3-Large",
+    "pretrained_weights": "MobileNet_V3_Large_Weights.DEFAULT (ImageNet-1K)",
+    "classifier_head": "Sequential(Linear(960, 1280), Hardswish(), Dropout(p=0.2), Linear(1280, 6))",
+    "total_parameters": 4209782,
+    "num_classes": 6
+  },
+  "class_mappings": {
+    "class_to_index": {
+      "ACK": 0,
+      "BCC": 1,
+      "MEL": 2,
+      "NEV": 3,
+      "SCC": 4,
+      "SEK": 5
+    },
+    "index_to_class": {
+      "0": "ACK",
+      "1": "BCC",
+      "2": "MEL",
+      "3": "NEV",
+      "4": "SCC",
+      "5": "SEK"
+    },
+    "class_descriptions": {
+      "ACK": "Actinic Keratosis",
+      "BCC": "Basal Cell Carcinoma",
+      "MEL": "Melanoma",
+      "NEV": "Melanocytic Nevus",
+      "SCC": "Squamous Cell Carcinoma",
+      "SEK": "Seborrheic Keratosis"
+    }
+  },
+  "input_specification": {
+    "dimensions": {
+      "channels": 3,
+      "height": 224,
+      "width": 224
+    },
+    "channel_order": "RGB",
+    "tensor_range": "[0.0, 1.0]",
+    "normalization": {
+      "mean": [0.485, 0.456, 0.406],
+      "std": [0.229, 0.224, 0.225]
+    },
+    "preprocessing_pipeline": [
+      "1. Format verification (PNG/JPEG/BMP/WebP) & raster decoding",
+      "2. Bilateral filtering for artifact suppression",
+      "3. Aspect-ratio preserving bicubic resize to 224x224 pixels",
+      "4. RGB color channel validation and BGR-to-RGB conversion if needed",
+      "5. Tensor conversion [0.0, 1.0] and ImageNet z-score normalization"
+    ]
+  },
+  "training_provenance": {
+    "dataset": "PAD-UFES-20 (Patient-stratified split)",
+    "train_samples": 1609,
+    "val_samples": 345,
+    "test_samples": 344,
+    "best_epoch": 1,
+    "best_criterion": "val_loss",
+    "best_validation_loss": 1.6427,
+    "loss_function": "Weighted CrossEntropyLoss (inverse class frequency weights)",
+    "optimizer": "AdamW (lr=1e-3, weight_decay=0.01)",
+    "training_configuration_file": "mobilenet_v3_large_config.json"
+  },
+  "confidence_calibration": {
+    "is_calibrated": true,
+    "method": "Temperature Scaling (L-BFGS optimization on validation set NLL)",
+    "optimal_temperature_T": 1.5367,
+    "calibration_file": "calibration_summary.json"
+  }
+}
+

@@ -1,0 +1,80 @@
+{
+  "experiment_name": "mobilenet_v3_large",
+  "model_name": "mobilenet_v3_large",
+  "total_epochs_trained": 3,
+  "best_epoch": 1,
+  "best_score": 1.6426962607148765,
+  "early_stopping_triggered": true,
+  "monitored_metric": "val_loss",
+  "total_time_seconds": 396.88,
+  "hyperparameters": {
+    "initial_learning_rate": 0.001,
+    "weight_decay": 0.01,
+    "batch_size": 32,
+    "num_epochs": 6,
+    "warmup_epochs": 1,
+    "early_stopping_patience": 2,
+    "early_stopping_min_delta": 0.005,
+    "lr_scheduler_factor": 0.5,
+    "lr_scheduler_patience": 1,
+    "use_class_weights": true,
+    "seed": 42
+  },
+  "history": {
+    "epoch": [
+      1,
+      2,
+      3
+    ],
+    "train_loss": [
+      1.4854935804755884,
+      1.0535856354229194,
+      0.7843228345186981
+    ],
+    "train_acc": [
+      0.41765071472964577,
+      0.5711622125543816,
+      0.6587942821628341
+    ],
+    "val_loss": [
+      1.6426962607148765,
+      1.9031179331351018,
+      1.661753753993822
+    ],
+    "val_accuracy": [
+      0.32753623188405795,
+      0.5623188405797102,
+      0.4985507246376812
+    ],
+    "val_balanced_accuracy": [
+      0.33401103238531965,
+      0.4304963038841671,
+      0.48391980489115977
+    ],
+    "val_macro_f1": [
+      0.2510821723053363,
+      0.4073357395255381,
+      0.4358755452107875
+    ],
+    "val_weighted_f1": [
+      0.33649203313090625,
+      0.5431196866869579,
+      0.5225061323896232
+    ],
+    "learning_rate": [
+      0.001,
+      0.0005,
+      0.0005
+    ],
+    "checkpoint_saved": [
+      true,
+      false,
+      false
+    ],
+    "patience_counter": [
+      0,
+      1,
+      2
+    ]
+  }
+}

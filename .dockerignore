@@ -1,0 +1,13 @@
+# Docker ignore rules
+.git
+.venv
+node_modules
+dist
+__pycache__
+*.pyc
+*.pyo
+.pytest_cache
+.matplotlib
+.matplotlib_cache
+*.sqlite3
+*.log

@@ -1,0 +1,270 @@
+{
+  "model_name": "mobilenet_v3_large",
+  "checkpoint_file": "mobilenet_v3_large_best.pt",
+  "trained_epoch": 1,
+  "validation_samples": 345,
+  "test_samples": 344,
+  "class_index_mapping": {
+    "ACK": 0,
+    "BCC": 1,
+    "MEL": 2,
+    "NEV": 3,
+    "SCC": 4,
+    "SEK": 5
+  },
+  "optimal_temperature_T": 1.5367,
+  "test_evaluation": {
+    "uncalibrated_T1": {
+      "num_samples": 344,
+      "num_classes": 6,
+      "top1_accuracy": 0.3779,
+      "ece": 0.0489,
+      "ece_percentage": "4.89%",
+      "mce": 0.3371,
+      "mce_percentage": "33.71%",
+      "brier_score": 0.7265,
+      "negative_log_likelihood": 1.4905,
+      "bin_details": [
+        {
+          "bin_index": 1,
+          "bin_range": [
+            0.0,
+            0.1
+          ],
+          "count": 0,
+          "accuracy": 0.0,
+          "confidence": 0.05,
+          "error_gap": 0.0
+        },
+        {
+          "bin_index": 2,
+          "bin_range": [
+            0.1,
+            0.2
+          ],
+          "count": 0,
+          "accuracy": 0.0,
+          "confidence": 0.15,
+          "error_gap": 0.0
+        },
+        {
+          "bin_index": 3,
+          "bin_range": [
+            0.2,
+            0.3
+          ],
+          "count": 86,
+          "accuracy": 0.2907,
+          "confidence": 0.262,
+          "error_gap": 0.0287
+        },
+        {
+          "bin_index": 4,
+          "bin_range": [
+            0.3,
+            0.4
+          ],
+          "count": 115,
+          "accuracy": 0.287,
+          "confidence": 0.3417,
+          "error_gap": 0.0548
+        },
+        {
+          "bin_index": 5,
+          "bin_range": [
+            0.4,
+            0.5
+          ],
+          "count": 73,
+          "accuracy": 0.411,
+          "confidence": 0.4441,
+          "error_gap": 0.0332
+        },
+        {
+          "bin_index": 6,
+          "bin_range": [
+            0.5,
+            0.6
+          ],
+          "count": 31,
+          "accuracy": 0.5484,
+          "confidence": 0.5543,
+          "error_gap": 0.0059
+        },
+        {
+          "bin_index": 7,
+          "bin_range": [
+            0.6,
+            0.7
+          ],
+          "count": 13,
+          "accuracy": 0.3077,
+          "confidence": 0.6448,
+          "error_gap": 0.3371
+        },
+        {
+          "bin_index": 8,
+          "bin_range": [
+            0.7,
+            0.8
+          ],
+          "count": 9,
+          "accuracy": 0.6667,
+          "confidence": 0.7383,
+          "error_gap": 0.0716
+        },
+        {
+          "bin_index": 9,
+          "bin_range": [
+            0.8,
+            0.9
+          ],
+          "count": 15,
+          "accuracy": 0.8667,
+          "confidence": 0.8458,
+          "error_gap": 0.0209
+        },
+        {
+          "bin_index": 10,
+          "bin_range": [
+            0.9,
+            1.0
+          ],
+          "count": 2,
+          "accuracy": 1.0,
+          "confidence": 0.9525,
+          "error_gap": 0.0475
+        }
+      ]
+    },
+    "calibrated_T_star": {
+      "num_samples": 344,
+      "num_classes": 6,
+      "top1_accuracy": 0.3779,
+      "ece": 0.052,
+      "ece_percentage": "5.20%",
+      "mce": 0.3598,
+      "mce_percentage": "35.98%",
+      "brier_score": 0.729,
+      "negative_log_likelihood": 1.5104,
+      "bin_details": [
+        {
+          "bin_index": 1,
+          "bin_range": [
+            0.0,
+            0.1
+          ],
+          "count": 0,
+          "accuracy": 0.0,
+          "confidence": 0.05,
+          "error_gap": 0.0
+        },
+        {
+          "bin_index": 2,
+          "bin_range": [
+            0.1,
+            0.2
+          ],
+          "count": 8,
+          "accuracy": 0.25,
+          "confidence": 0.1936,
+          "error_gap": 0.0564
+        },
+        {
+          "bin_index": 3,
+          "bin_range": [
+            0.2,
+            0.3
+          ],
+          "count": 174,
+          "accuracy": 0.3046,
+          "confidence": 0.2548,
+          "error_gap": 0.0498
+        },
+        {
+          "bin_index": 4,
+          "bin_range": [
+            0.3,
+            0.4
+          ],
+          "count": 97,
+          "accuracy": 0.3608,
+          "confidence": 0.3423,
+          "error_gap": 0.0185
+        },
+        {
+          "bin_index": 5,
+          "bin_range": [
+            0.4,
+            0.5
+          ],
+          "count": 36,
+          "accuracy": 0.5,
+          "confidence": 0.4436,
+          "error_gap": 0.0564
+        },
+        {
+          "bin_index": 6,
+          "bin_range": [
+            0.5,
+            0.6
+          ],
+          "count": 12,
+          "accuracy": 0.5,
+          "confidence": 0.5394,
+          "error_gap": 0.0394
+        },
+        {
+          "bin_index": 7,
+          "bin_range": [
+            0.6,
+            0.7
+          ],
+          "count": 11,
+          "accuracy": 1.0,
+          "confidence": 0.6402,
+          "error_gap": 0.3598
+        },
+        {
+          "bin_index": 8,
+          "bin_range": [
+            0.7,
+            0.8
+          ],
+          "count": 5,
+          "accuracy": 0.8,
+          "confidence": 0.7276,
+          "error_gap": 0.0724
+        },
+        {
+          "bin_index": 9,
+          "bin_range": [
+            0.8,
+            0.9
+          ],
+          "count": 1,
+          "accuracy": 1.0,
+          "confidence": 0.8431,
+          "error_gap": 0.1569
+        },
+        {
+          "bin_index": 10,
+          "bin_range": [
+            0.9,
+            1.0
+          ],
+          "count": 0,
+          "accuracy": 0.0,
+          "confidence": 0.95,
+          "error_gap": 0.0
+        }
+      ]
+    },
+    "ece_reduction": -0.0031,
+    "ece_reduction_percentage": "-0.31%",
+    "brier_reduction": -0.0025
+  },
+  "clinical_guidance": {
+    "distinction": "Raw model softmax scores reflect internal neural feature activation strength within a closed 6-class space. They must NOT be interpreted as true epidemiological or Bayesian disease probabilities. Temperature scaling calibrates confidence values so that predicted confidence matches empirical accuracy, mitigating dangerous overconfidence in clinical decision support."
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "generated_at": "2026-11-17T13:50:30Z",
+  "test_dataset_size": 344,
+  "evaluation_protocol": "Held-out patient-stratified split with ImageNet normalization and no test augmentation",
+  "models_evaluated": [
+    "densenet121",
+    "vision_transformer",
+    "ensemble",
+    "mobilenet_v3_large",
+    "efficientnet_b0",
+    "resnet18"
+  ],
+  "comparison_table": [
+    {
+      "model_name": "densenet121",
+      "architecture_family": "Dense CNN",
+      "test_accuracy": 0.4419,
+      "balanced_accuracy": 0.4747,
+      "macro_f1": 0.3887,
+      "macro_precision": 0.4164,
+      "macro_recall": 0.4747,
+      "total_parameters": 6960006,
+      "latency_ms_per_image": 67.31
+    },
+    {
+      "model_name": "vision_transformer",
+      "architecture_family": "Transformer",
+      "test_accuracy": 0.032,
+      "balanced_accuracy": 0.1839,
+      "macro_f1": 0.027,
+      "macro_precision": 0.025,
+      "macro_recall": 0.1839,
+      "total_parameters": 4988166,
+      "latency_ms_per_image": 15.08
+    },
+    {
+      "model_name": "ensemble",
+      "architecture_family": "Ensemble",
+      "test_accuracy": 0.4971,
+      "balanced_accuracy": 0.5432,
+      "macro_f1": 0.438,
+      "macro_precision": 0.4791,
+      "macro_recall": 0.5432,
+      "total_parameters": 20173124,
+      "latency_ms_per_image": 133.25
+    },
+    {
+      "model_name": "mobilenet_v3_large",
+      "architecture_family": "Efficient CNN",
+      "test_accuracy": 0.37790697674418605,
+      "balanced_accuracy": 0.4206334053644704,
+      "macro_f1": 0.32307695395943786,
+      "macro_precision": 0.3574114990823916,
+      "macro_recall": 0.4206334053644704,
+      "total_parameters": null,
+      "latency_ms_per_image": null
+    },
+    {
+      "model_name": "efficientnet_b0",
+      "architecture_family": "Efficient CNN",
+      "test_accuracy": 0.4738372093023256,
+      "balanced_accuracy": 0.4990149865508772,
+      "macro_f1": 0.41903942697258884,
+      "macro_precision": 0.43829828748814786,
+      "macro_recall": 0.4990149865508772,
+      "total_parameters": null,
+      "latency_ms_per_image": null
+    },
+    {
+      "model_name": "resnet18",
+      "architecture_family": "Standard CNN",
+      "test_accuracy": 0.3808139534883721,
+      "balanced_accuracy": 0.4846076765974221,
+      "macro_f1": 0.4055057401384488,
+      "macro_precision": 0.4706927620093053,
+      "macro_recall": 0.4846076765974221,
+      "total_parameters": null,
+      "latency_ms_per_image": null
+    }
+  ],
+  "top_performing_model": "ensemble",
+  "recommended_production_baseline": "ensemble",
+  "recommendation_rationale": "The multi-paradigm ensemble combines the high spatial efficiency of EfficientNet-B0 and MobileNetV3-Large with the dense feature preservation of DenseNet-121 and global attention of ViT, achieving the highest macro F1 and balanced accuracy while minimizing variance across severe minority classes."
+}

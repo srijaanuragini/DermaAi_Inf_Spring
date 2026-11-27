@@ -1,0 +1,141 @@
+{
+  "annotation_audit": {
+    "dataset_name": "PAD-UFES-20",
+    "total_records": 2298,
+    "columns_present": [
+      "patient_id",
+      "lesion_id",
+      "smoke",
+      "drink",
+      "background_father",
+      "background_mother",
+      "age",
+      "pesticide",
+      "gender",
+      "skin_cancer_history",
+      "cancer_history",
+      "has_piped_water",
+      "has_sewage_system",
+      "fitspatrick",
+      "region",
+      "diameter_1",
+      "diameter_2",
+      "diagnostic",
+      "itch",
+      "grew",
+      "hurt",
+      "changed",
+      "bleed",
+      "elevation",
+      "img_id",
+      "biopsed"
+    ],
+    "pixel_segmentation_masks_exist": false,
+    "bounding_box_coordinates_exist": false,
+    "annotations_provided": {
+      "image_level_diagnostic_ground_truth": true,
+      "biopsy_verified_gold_standard": true,
+      "physical_lesion_diameter_mm": [
+        "diameter_1",
+        "diameter_2"
+      ],
+      "anatomical_site": true,
+      "clinical_symptoms": [
+        "itch",
+        "grew",
+        "hurt",
+        "changed",
+        "bleed",
+        "elevation"
+      ],
+      "patient_demographics": [
+        "age",
+        "gender",
+        "fitspatrick"
+      ]
+    },
+    "annotations_NOT_provided": [
+      "Pixel-level binary masks / segmentation ground truth",
+      "Spatial bounding-box coordinates [x_min, y_min, x_max, y_max]",
+      "Contour polygon vertices",
+      "Keypoint / landmark coordinates"
+    ]
+  },
+  "demonstration_samples": [
+    {
+      "img_id": "PAT_995_1867_5.png",
+      "diagnostic": "MEL",
+      "wsol_bbox": [
+        50,
+        61,
+        168,
+        181
+      ],
+      "morphological_bbox": [
+        64,
+        103,
+        160,
+        160
+      ],
+      "wsol_box_area_ratio": 0.2822
+    },
+    {
+      "img_id": "PAT_875_1668_588.png",
+      "diagnostic": "BCC",
+      "wsol_bbox": [
+        45,
+        61,
+        157,
+        177
+      ],
+      "morphological_bbox": [
+        51,
+        69,
+        161,
+        186
+      ],
+      "wsol_box_area_ratio": 0.2589
+    },
+    {
+      "img_id": "PAT_1516_1765_530.png",
+      "diagnostic": "NEV",
+      "wsol_bbox": [
+        45,
+        51,
+        184,
+        179
+      ],
+      "morphological_bbox": [
+        84,
+        74,
+        155,
+        166
+      ],
+      "wsol_box_area_ratio": 0.3546
+    },
+    {
+      "img_id": "PAT_868_1657_698.png",
+      "diagnostic": "ACK",
+      "wsol_bbox": [
+        0,
+        99,
+        155,
+        224
+      ],
+      "morphological_bbox": [
+        50,
+        50,
+        174,
+        174
+      ],
+      "wsol_box_area_ratio": 0.3861
+    }
+  ],
+  "technical_conclusions": {
+    "supervised_detection_status": "UNFEASIBLE without external synthetic labels or human contour annotation.",
+    "wsol_gradcam_feasibility": "FEASIBLE and functioning. Accurately localizes high-activation lesion cores without bounding box supervision.",
+    "morphological_segmentation_feasibility": "PARTIALLY FEASIBLE. Functions on dark, high-contrast pigmented lesions (e.g. MEL, NEV), but degrades on diffuse non-pigmented lesions (e.g. superficial BCC, ACK).",
+    "clinical_recommendation": "Do NOT claim full supervised lesion segmentation for DermAI without pixel ground truth. Instead, recommend Phase 1: Weakly-Supervised Localization (Grad-CAM) to generate clinician attention maps; Phase 2: Transfer learning from ISIC-2018 Task 1 pretrained U-Net / SAM for zero-shot clinical boundary proposal."
+  },
+  "figure_path": "D:\\onedrive\\Desktop\\DermaAi_Inf_SpringBoard\\docs\\figures\\lesion_detection_prototypes.png"
+}

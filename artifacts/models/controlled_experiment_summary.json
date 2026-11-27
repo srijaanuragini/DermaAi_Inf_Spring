@@ -1,0 +1,498 @@
+{
+  "comparison_table": [
+    {
+      "Parameter / Metric": "Initial Learning Rate (\u03b7)",
+      "Config A (Baseline)": "3.0e-4",
+      "Config B (Aggressive)": "1.5e-3",
+      "Delta (B - A)": "+1.2e-3 (5x higher)"
+    },
+    {
+      "Parameter / Metric": "Total Epochs Executed",
+      "Config A (Baseline)": "5",
+      "Config B (Aggressive)": "4",
+      "Delta (B - A)": "-1"
+    },
+    {
+      "Parameter / Metric": "Best Checkpoint Epoch",
+      "Config A (Baseline)": "Epoch 3",
+      "Config B (Aggressive)": "Epoch 2",
+      "Delta (B - A)": "-1"
+    },
+    {
+      "Parameter / Metric": "Best Validation Loss",
+      "Config A (Baseline)": "1.2220",
+      "Config B (Aggressive)": "1.1625",
+      "Delta (B - A)": "-0.0595"
+    },
+    {
+      "Parameter / Metric": "Validation Macro F1-Score",
+      "Config A (Baseline)": "42.29%",
+      "Config B (Aggressive)": "43.83%",
+      "Delta (B - A)": "+1.55%"
+    },
+    {
+      "Parameter / Metric": "Test Set Accuracy (N=344)",
+      "Config A (Baseline)": "49.13%",
+      "Config B (Aggressive)": "38.08%",
+      "Delta (B - A)": "-11.05%"
+    },
+    {
+      "Parameter / Metric": "Test Set Balanced Accuracy",
+      "Config A (Baseline)": "58.16%",
+      "Config B (Aggressive)": "48.46%",
+      "Delta (B - A)": "-9.70%"
+    },
+    {
+      "Parameter / Metric": "Test Set Macro F1-Score",
+      "Config A (Baseline)": "47.08%",
+      "Config B (Aggressive)": "40.55%",
+      "Delta (B - A)": "-6.53%"
+    },
+    {
+      "Parameter / Metric": "Early Stopping Triggered",
+      "Config A (Baseline)": "Yes",
+      "Config B (Aggressive)": "Yes",
+      "Delta (B - A)": "-"
+    },
+    {
+      "Parameter / Metric": "Total Training Wall-Time",
+      "Config A (Baseline)": "496.8s",
+      "Config B (Aggressive)": "412.6s",
+      "Delta (B - A)": "-84.2s"
+    }
+  ],
+  "config_a_summary": {
+    "experiment_name": "config_a_lr_3e4",
+    "model_name": "resnet18",
+    "total_epochs_trained": 5,
+    "best_epoch": 3,
+    "best_score": 1.2220041696576105,
+    "early_stopping_triggered": true,
+    "monitored_metric": "val_loss",
+    "total_time_seconds": 496.82,
+    "hyperparameters": {
+      "initial_learning_rate": 0.0003,
+      "weight_decay": 0.01,
+      "batch_size": 32,
+      "num_epochs": 6,
+      "warmup_epochs": 1,
+      "early_stopping_patience": 2,
+      "early_stopping_min_delta": 0.005,
+      "lr_scheduler_factor": 0.5,
+      "lr_scheduler_patience": 1,
+      "use_class_weights": true,
+      "seed": 42
+    },
+    "history": {
+      "epoch": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "train_loss": [
+        1.8553844239120532,
+        1.3937989768958226,
+        0.9499154845848818,
+        0.745511107114326,
+        0.6306593633720488
+      ],
+      "train_acc": [
+        0.22063393412057178,
+        0.4586699813548788,
+        0.5910503418272218,
+        0.689869484151647,
+        0.7358607830950901
+      ],
+      "val_loss": [
+        1.6943248572556868,
+        1.254698770288108,
+        1.2220041696576105,
+        1.2597582851631055,
+        1.2579161049663157
+      ],
+      "val_accuracy": [
+        0.26666666666666666,
+        0.3681159420289855,
+        0.4463768115942029,
+        0.463768115942029,
+        0.48695652173913045
+      ],
+      "val_balanced_accuracy": [
+        0.2498869361549242,
+        0.45161832239622085,
+        0.5314003265265823,
+        0.49533180087076367,
+        0.5036496303296466
+      ],
+      "val_macro_f1": [
+        0.23148357077123163,
+        0.355416711546729,
+        0.42286448536448534,
+        0.3963150172711584,
+        0.4380333736211654
+      ],
+      "val_weighted_f1": [
+        0.2783467854070673,
+        0.39970429753751496,
+        0.4405967188575884,
+        0.45647192287809746,
+        0.5103263326647455
+      ],
+      "learning_rate": [
+        0.0003,
+        0.00015,
+        0.00015,
+        0.00015,
+        0.00015
+      ],
+      "checkpoint_saved": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "patience_counter": [
+        0,
+        0,
+        0,
+        1,
+        2
+      ]
+    }
+  },
+  "config_b_summary": {
+    "experiment_name": "config_b_lr_15e3",
+    "model_name": "resnet18",
+    "total_epochs_trained": 4,
+    "best_epoch": 2,
+    "best_score": 1.1625049259351647,
+    "early_stopping_triggered": true,
+    "monitored_metric": "val_loss",
+    "total_time_seconds": 412.64,
+    "hyperparameters": {
+      "initial_learning_rate": 0.0015,
+      "weight_decay": 0.01,
+      "batch_size": 32,
+      "num_epochs": 6,
+      "warmup_epochs": 1,
+      "early_stopping_patience": 2,
+      "early_stopping_min_delta": 0.005,
+      "lr_scheduler_factor": 0.5,
+      "lr_scheduler_patience": 1,
+      "use_class_weights": true,
+      "seed": 42
+    },
+    "history": {
+      "epoch": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "train_loss": [
+        1.7476346792087116,
+        1.412346795229085,
+        0.9229137992325446,
+        0.791252518900438
+      ],
+      "train_acc": [
+        0.28899937849596025,
+        0.48353014294592916,
+        0.6264760720944687,
+        0.6457426973275326
+      ],
+      "val_loss": [
+        1.4989582676818405,
+        1.1625049259351647,
+        1.4999341950900313,
+        1.247282057914181
+      ],
+      "val_accuracy": [
+        0.336231884057971,
+        0.39420289855072466,
+        0.47246376811594204,
+        0.518840579710145
+      ],
+      "val_balanced_accuracy": [
+        0.3924088675174746,
+        0.5591574809026615,
+        0.45798900431333234,
+        0.5095496291803651
+      ],
+      "val_macro_f1": [
+        0.30508562259656524,
+        0.43832370504958945,
+        0.4044431129859318,
+        0.43805037232321115
+      ],
+      "val_weighted_f1": [
+        0.36241970476447666,
+        0.4111229923539346,
+        0.457184230912906,
+        0.5287685716596969
+      ],
+      "learning_rate": [
+        0.0015,
+        0.00075,
+        0.00075,
+        0.00075
+      ],
+      "checkpoint_saved": [
+        true,
+        true,
+        false,
+        false
+      ],
+      "patience_counter": [
+        0,
+        0,
+        1,
+        2
+      ]
+    }
+  },
+  "test_metrics_a": {
+    "model_name": "resnet18",
+    "checkpoint_path": "D:\\onedrive\\Desktop\\DermaAi_Inf_SpringBoard\\artifacts\\models\\config_a_lr_3e4_best.pt",
+    "overall_accuracy": 0.49127906976744184,
+    "balanced_accuracy": 0.5816150990175432,
+    "macro_precision": 0.48921840870993405,
+    "macro_recall": 0.5816150990175432,
+    "macro_f1": 0.47080952291501416,
+    "weighted_f1": 0.48670090506483177,
+    "class_names": [
+      "ACK",
+      "BCC",
+      "MEL",
+      "NEV",
+      "SCC",
+      "SEK"
+    ],
+    "confusion_matrix": [
+      [
+        74,
+        2,
+        3,
+        4,
+        18,
+        7
+      ],
+      [
+        26,
+        30,
+        6,
+        15,
+        43,
+        7
+      ],
+      [
+        0,
+        0,
+        7,
+        1,
+        0,
+        0
+      ],
+      [
+        3,
+        0,
+        1,
+        27,
+        0,
+        7
+      ],
+      [
+        9,
+        3,
+        0,
+        2,
+        14,
+        1
+      ],
+      [
+        6,
+        0,
+        4,
+        5,
+        2,
+        17
+      ]
+    ],
+    "classification_report": {
+      "ACK": {
+        "precision": 0.6271186440677966,
+        "recall": 0.6851851851851852,
+        "f1-score": 0.6548672566371682,
+        "support": 108.0
+      },
+      "BCC": {
+        "precision": 0.8571428571428571,
+        "recall": 0.23622047244094488,
+        "f1-score": 0.37037037037037035,
+        "support": 127.0
+      },
+      "MEL": {
+        "precision": 0.3333333333333333,
+        "recall": 0.875,
+        "f1-score": 0.4827586206896552,
+        "support": 8.0
+      },
+      "NEV": {
+        "precision": 0.5,
+        "recall": 0.7105263157894737,
+        "f1-score": 0.5869565217391305,
+        "support": 38.0
+      },
+      "SCC": {
+        "precision": 0.18181818181818182,
+        "recall": 0.4827586206896552,
+        "f1-score": 0.2641509433962264,
+        "support": 29.0
+      },
+      "SEK": {
+        "precision": 0.4358974358974359,
+        "recall": 0.5,
+        "f1-score": 0.4657534246575342,
+        "support": 34.0
+      },
+      "accuracy": 0.49127906976744184,
+      "macro avg": {
+        "precision": 0.48921840870993405,
+        "recall": 0.5816150990175432,
+        "f1-score": 0.47080952291501416,
+        "support": 344.0
+      },
+      "weighted avg": {
+        "precision": 0.6347263464429408,
+        "recall": 0.49127906976744184,
+        "f1-score": 0.48670090506483177,
+        "support": 344.0
+      }
+    }
+  },
+  "test_metrics_b": {
+    "model_name": "resnet18",
+    "checkpoint_path": "D:\\onedrive\\Desktop\\DermaAi_Inf_SpringBoard\\artifacts\\models\\config_b_lr_15e3_best.pt",
+    "overall_accuracy": 0.3808139534883721,
+    "balanced_accuracy": 0.4846076765974221,
+    "macro_precision": 0.4706927620093053,
+    "macro_recall": 0.4846076765974221,
+    "macro_f1": 0.4055057401384488,
+    "weighted_f1": 0.39106281998736286,
+    "class_names": [
+      "ACK",
+      "BCC",
+      "MEL",
+      "NEV",
+      "SCC",
+      "SEK"
+    ],
+    "confusion_matrix": [
+      [
+        56,
+        3,
+        1,
+        6,
+        34,
+        8
+      ],
+      [
+        6,
+        14,
+        0,
+        15,
+        86,
+        6
+      ],
+      [
+        1,
+        0,
+        5,
+        2,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        5,
+        24,
+        3,
+        5
+      ],
+      [
+        3,
+        3,
+        0,
+        3,
+        16,
+        4
+      ],
+      [
+        5,
+        0,
+        1,
+        9,
+        3,
+        16
+      ]
+    ],
+    "classification_report": {
+      "ACK": {
+        "precision": 0.7777777777777778,
+        "recall": 0.5185185185185185,
+        "f1-score": 0.6222222222222222,
+        "support": 108.0
+      },
+      "BCC": {
+        "precision": 0.7,
+        "recall": 0.11023622047244094,
+        "f1-score": 0.19047619047619047,
+        "support": 127.0
+      },
+      "MEL": {
+        "precision": 0.4166666666666667,
+        "recall": 0.625,
+        "f1-score": 0.5,
+        "support": 8.0
+      },
+      "NEV": {
+        "precision": 0.4067796610169492,
+        "recall": 0.631578947368421,
+        "f1-score": 0.4948453608247423,
+        "support": 38.0
+      },
+      "SCC": {
+        "precision": 0.11267605633802817,
+        "recall": 0.5517241379310345,
+        "f1-score": 0.1871345029239766,
+        "support": 29.0
+      },
+      "SEK": {
+        "precision": 0.41025641025641024,
+        "recall": 0.47058823529411764,
+        "f1-score": 0.4383561643835616,
+        "support": 34.0
+      },
+      "accuracy": 0.3808139534883721,
+      "macro avg": {
+        "precision": 0.4706927620093053,
+        "recall": 0.4846076765974221,
+        "f1-score": 0.4055057401384488,
+        "support": 344.0
+      },
+      "weighted avg": {
+        "precision": 0.6072886163793552,
+        "recall": 0.3808139534883721,
+        "f1-score": 0.39106281998736286,
+        "support": 344.0
+      }
+    }
+  },
+  "recommended_configuration": "Configuration A",
+  "technical_interpretation": "Configuration A achieved superior overall generalization on unseen patients. Configuration A (lr=3e-4) maintained smooth gradient steps, permitting effective feature extraction without destructive parameter updates. In contrast, Configuration B (lr=1.5e-3) exhibited higher validation loss volatility and triggered earlier learning-rate decay under ReduceLROnPlateau. Early stopping successfully captured the optimal weights prior to overfitting in both runs, preserving the best validation state.",
+  "figure_path": "D:\\onedrive\\Desktop\\DermaAi_Inf_SpringBoard\\docs\\figures\\controlled_experiment_comparison.png"
+}

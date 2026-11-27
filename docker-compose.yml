@@ -1,0 +1,40 @@
+version: '3.8'
+
+services:
+  backend:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    container_name: dermai-backend
+    ports:
+      - "8000:8000"
+    environment:
+      - DERMAAI_DATABASE_URL=sqlite:////app/backend/database.sqlite
+      - DERMAAI_STORAGE_DIR=/app/backend/storage
+      - DERMAAI_JWT_SECRET=dermai-production-secret-key-jwt-2026
+    volumes:
+      - backend_storage:/app/backend/storage
+      - backend_db:/app/backend/db
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/health"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 15s
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    container_name: dermai-frontend
+    ports:
+      - "3000:80"
+    depends_on:
+      backend:
+        condition: service_healthy
+    restart: unless-stopped
+
+volumes:
+  backend_storage:
+  backend_db:

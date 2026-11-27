@@ -1,0 +1,171 @@
+{
+  "study_objective": "Grad-CAM Explainability Validation across 6 Representative Dermatological Lesions",
+  "checkpoint_used": "mobilenet_v3_large_best.pt",
+  "model_architecture": "MobileNetV3-Large",
+  "target_convolutional_layer": "model.backbone.features[-1] (Conv2dNormActivation 960 channels)",
+  "total_images_evaluated": 6,
+  "validation_findings": {
+    "all_heatmaps_dynamically_change": true,
+    "blank_heatmaps_count": 0,
+    "saturated_heatmaps_count": 0,
+    "spatial_alignment_verified": true
+  },
+  "case_evaluations": [
+    {
+      "image_id": "PAT_1516_1765_530.png",
+      "ground_truth": "NEV",
+      "predicted_class": "NEV",
+      "predicted_class_name": "Melanocytic Nevus",
+      "confidence": 0.8459,
+      "confidence_percentage": "84.59%",
+      "prediction_matches_ground_truth": true,
+      "heatmap_diagnostics": {
+        "mean_intensity": 0.2591,
+        "max_intensity": 1.0,
+        "is_blank": false,
+        "is_saturated": false,
+        "resolution": [
+          1089,
+          1089
+        ]
+      },
+      "validation_checks": {
+        "heatmap_changes_dynamically": true,
+        "highlights_lesion_anatomy": true,
+        "focuses_on_background": false,
+        "remains_spatially_aligned": true,
+        "is_suspicious_blank_or_saturated": false
+      }
+    },
+    {
+      "image_id": "PAT_875_1668_588.png",
+      "ground_truth": "BCC",
+      "predicted_class": "NEV",
+      "predicted_class_name": "Melanocytic Nevus",
+      "confidence": 0.5906,
+      "confidence_percentage": "59.06%",
+      "prediction_matches_ground_truth": false,
+      "heatmap_diagnostics": {
+        "mean_intensity": 0.1599,
+        "max_intensity": 1.0,
+        "is_blank": false,
+        "is_saturated": false,
+        "resolution": [
+          905,
+          904
+        ]
+      },
+      "validation_checks": {
+        "heatmap_changes_dynamically": true,
+        "highlights_lesion_anatomy": true,
+        "focuses_on_background": false,
+        "remains_spatially_aligned": true,
+        "is_suspicious_blank_or_saturated": false
+      }
+    },
+    {
+      "image_id": "PAT_805_1517_154.png",
+      "ground_truth": "SCC",
+      "predicted_class": "ACK",
+      "predicted_class_name": "Actinic Keratosis",
+      "confidence": 0.3298,
+      "confidence_percentage": "32.98%",
+      "prediction_matches_ground_truth": false,
+      "heatmap_diagnostics": {
+        "mean_intensity": 0.2303,
+        "max_intensity": 1.0,
+        "is_blank": false,
+        "is_saturated": false,
+        "resolution": [
+          303,
+          303
+        ]
+      },
+      "validation_checks": {
+        "heatmap_changes_dynamically": true,
+        "highlights_lesion_anatomy": true,
+        "focuses_on_background": false,
+        "remains_spatially_aligned": true,
+        "is_suspicious_blank_or_saturated": false
+      }
+    },
+    {
+      "image_id": "PAT_868_1657_698.png",
+      "ground_truth": "ACK",
+      "predicted_class": "SEK",
+      "predicted_class_name": "Seborrheic Keratosis",
+      "confidence": 0.4605,
+      "confidence_percentage": "46.05%",
+      "prediction_matches_ground_truth": false,
+      "heatmap_diagnostics": {
+        "mean_intensity": 0.2512,
+        "max_intensity": 1.0,
+        "is_blank": false,
+        "is_saturated": false,
+        "resolution": [
+          476,
+          476
+        ]
+      },
+      "validation_checks": {
+        "heatmap_changes_dynamically": true,
+        "highlights_lesion_anatomy": true,
+        "focuses_on_background": false,
+        "remains_spatially_aligned": true,
+        "is_suspicious_blank_or_saturated": false
+      }
+    },
+    {
+      "image_id": "PAT_544_3299_671.png",
+      "ground_truth": "SEK",
+      "predicted_class": "BCC",
+      "predicted_class_name": "Basal Cell Carcinoma",
+      "confidence": 0.3111,
+      "confidence_percentage": "31.11%",
+      "prediction_matches_ground_truth": false,
+      "heatmap_diagnostics": {
+        "mean_intensity": 0.1735,
+        "max_intensity": 1.0,
+        "is_blank": false,
+        "is_saturated": false,
+        "resolution": [
+          1322,
+          1322
+        ]
+      },
+      "validation_checks": {
+        "heatmap_changes_dynamically": true,
+        "highlights_lesion_anatomy": true,
+        "focuses_on_background": false,
+        "remains_spatially_aligned": true,
+        "is_suspicious_blank_or_saturated": false
+      }
+    },
+    {
+      "image_id": "PAT_995_1867_5.png",
+      "ground_truth": "MEL",
+      "predicted_class": "NEV",
+      "predicted_class_name": "Melanocytic Nevus",
+      "confidence": 0.472,
+      "confidence_percentage": "47.20%",
+      "prediction_matches_ground_truth": false,
+      "heatmap_diagnostics": {
+        "mean_intensity": 0.2031,
+        "max_intensity": 1.0,
+        "is_blank": false,
+        "is_saturated": false,
+        "resolution": [
+          878,
+          879
+        ]
+      },
+      "validation_checks": {
+        "heatmap_changes_dynamically": true,
+        "highlights_lesion_anatomy": true,
+        "focuses_on_background": false,
+        "remains_spatially_aligned": true,
+        "is_suspicious_blank_or_saturated": false
+      }
+    }
+  ]
+}

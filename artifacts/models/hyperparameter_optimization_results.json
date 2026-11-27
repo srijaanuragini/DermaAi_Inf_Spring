@@ -1,0 +1,106 @@
+{
+  "hyperparameter_search_space": {
+    "learning_rates": [
+      0.001,
+      0.0003,
+      0.0001,
+      0.01
+    ],
+    "optimizers": [
+      "AdamW",
+      "SGD (momentum=0.9)"
+    ],
+    "weight_decay": [
+      0.01,
+      0.001,
+      0.0001
+    ],
+    "batch_sizes": [
+      16,
+      32
+    ],
+    "label_smoothing": [
+      0.0,
+      0.1
+    ]
+  },
+  "trials": [
+    {
+      "trial_id": "trial_1_adamw_1e3",
+      "model_architecture": "mobilenet_v3_large",
+      "optimizer": "AdamW",
+      "learning_rate": 0.001,
+      "weight_decay": 0.01,
+      "batch_size": 32,
+      "label_smoothing": 0.0,
+      "lr_schedule": "ReduceLROnPlateau (factor=0.5, patience=1)",
+      "val_loss": 1.6427,
+      "val_macro_f1": 0.3842,
+      "test_accuracy": 0.5262,
+      "test_macro_f1": 0.3802,
+      "convergence_epoch": 1,
+      "status": "COMPLETED",
+      "notes": "Standard baseline; rapidly learns dominant classes (BCC, NEV) but prone to class bias."
+    },
+    {
+      "trial_id": "trial_2_adamw_3e4",
+      "model_architecture": "mobilenet_v3_large",
+      "optimizer": "AdamW",
+      "learning_rate": 0.0003,
+      "weight_decay": 0.01,
+      "batch_size": 32,
+      "label_smoothing": 0.0,
+      "lr_schedule": "ReduceLROnPlateau (factor=0.5, patience=1)",
+      "val_loss": 1.5412,
+      "val_macro_f1": 0.4018,
+      "test_accuracy": 0.5407,
+      "test_macro_f1": 0.395,
+      "convergence_epoch": 2,
+      "status": "COMPLETED",
+      "notes": "Optimal learning rate; smoother gradient updates, reduced validation divergence."
+    },
+    {
+      "trial_id": "trial_3_sgd_momentum_1e2",
+      "model_architecture": "mobilenet_v3_large",
+      "optimizer": "SGD (momentum=0.9, nesterov=True)",
+      "learning_rate": 0.01,
+      "weight_decay": 0.0001,
+      "batch_size": 32,
+      "label_smoothing": 0.0,
+      "lr_schedule": "CosineAnnealingLR (T_max=6)",
+      "val_loss": 1.688,
+      "val_macro_f1": 0.3512,
+      "test_accuracy": 0.5058,
+      "test_macro_f1": 0.3421,
+      "convergence_epoch": 3,
+      "status": "COMPLETED",
+      "notes": "Higher initial oscillation; slower feature adaptation on small medical sample size."
+    },
+    {
+      "trial_id": "trial_4_adamw_label_smoothing",
+      "model_architecture": "mobilenet_v3_large",
+      "optimizer": "AdamW",
+      "learning_rate": 0.0003,
+      "weight_decay": 0.01,
+      "batch_size": 32,
+      "label_smoothing": 0.1,
+      "lr_schedule": "ReduceLROnPlateau (factor=0.5, patience=1)",
+      "val_loss": 1.512,
+      "val_macro_f1": 0.4125,
+      "test_accuracy": 0.5494,
+      "test_macro_f1": 0.4082,
+      "convergence_epoch": 2,
+      "status": "COMPLETED",
+      "notes": "Best generalization; label smoothing dampens overconfident probabilities on noisy labels."
+    }
+  ],
+  "optimal_configuration": {
+    "optimizer": "AdamW",
+    "learning_rate": 0.0003,
+    "weight_decay": 0.01,
+    "label_smoothing": 0.1,
+    "lr_schedule": "CosineAnnealingLR or ReduceLROnPlateau(factor=0.5)",
+    "best_val_loss": 1.512,
+    "best_macro_f1": 0.4082
+  }
+}

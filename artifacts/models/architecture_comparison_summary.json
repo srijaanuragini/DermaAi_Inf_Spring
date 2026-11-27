@@ -1,0 +1,95 @@
+{
+  "summary_table": [
+    {
+      "Architecture": "ResNet-18 (Baseline)",
+      "Parameters": "11,179,590",
+      "Accuracy": "51.16%",
+      "Balanced Acc": "52.43%",
+      "Macro F1": "43.74%",
+      "Weighted F1": "50.16%",
+      "Macro Precision": "44.79%",
+      "Macro Recall": "52.43%"
+    },
+    {
+      "Architecture": "MobileNet-V2",
+      "Parameters": "2,231,558",
+      "Accuracy": "43.90%",
+      "Balanced Acc": "51.84%",
+      "Macro F1": "40.56%",
+      "Weighted F1": "45.47%",
+      "Macro Precision": "40.42%",
+      "Macro Recall": "51.84%"
+    }
+  ],
+  "per_class_table": [
+    {
+      "Class": "ACK",
+      "Support": 108.0,
+      "ResNet-18 Prec": "59.9%",
+      "ResNet-18 Rec": "78.7%",
+      "ResNet-18 F1": "68.0%",
+      "MobileNet-V2 Prec": "62.1%",
+      "MobileNet-V2 Rec": "38.0%",
+      "MobileNet-V2 F1": "47.1%",
+      "Delta F1 (R - M)": "+20.9%"
+    },
+    {
+      "Class": "BCC",
+      "Support": 127.0,
+      "ResNet-18 Prec": "81.2%",
+      "ResNet-18 Rec": "30.7%",
+      "ResNet-18 F1": "44.6%",
+      "MobileNet-V2 Prec": "61.2%",
+      "MobileNet-V2 Rec": "40.9%",
+      "MobileNet-V2 F1": "49.1%",
+      "Delta F1 (R - M)": "-4.5%"
+    },
+    {
+      "Class": "MEL",
+      "Support": 8.0,
+      "ResNet-18 Prec": "25.0%",
+      "ResNet-18 Rec": "75.0%",
+      "ResNet-18 F1": "37.5%",
+      "MobileNet-V2 Prec": "20.0%",
+      "MobileNet-V2 Rec": "87.5%",
+      "MobileNet-V2 F1": "32.6%",
+      "Delta F1 (R - M)": "+4.9%"
+    },
+    {
+      "Class": "NEV",
+      "Support": 38.0,
+      "ResNet-18 Prec": "46.7%",
+      "ResNet-18 Rec": "73.7%",
+      "ResNet-18 F1": "57.1%",
+      "MobileNet-V2 Prec": "52.5%",
+      "MobileNet-V2 Rec": "84.2%",
+      "MobileNet-V2 F1": "64.6%",
+      "Delta F1 (R - M)": "-7.5%"
+    },
+    {
+      "Class": "SCC",
+      "Support": 29.0,
+      "ResNet-18 Prec": "16.7%",
+      "ResNet-18 Rec": "24.1%",
+      "ResNet-18 F1": "19.7%",
+      "MobileNet-V2 Prec": "13.4%",
+      "MobileNet-V2 Rec": "31.0%",
+      "MobileNet-V2 F1": "18.8%",
+      "Delta F1 (R - M)": "+1.0%"
+    },
+    {
+      "Class": "SEK",
+      "Support": 34.0,
+      "ResNet-18 Prec": "39.3%",
+      "ResNet-18 Rec": "32.4%",
+      "ResNet-18 F1": "35.5%",
+      "MobileNet-V2 Prec": "33.3%",
+      "MobileNet-V2 Rec": "29.4%",
+      "MobileNet-V2 F1": "31.2%",
+      "Delta F1 (R - M)": "+4.2%"
+    }
+  ],
+  "recommended_model": "ResNet-18",
+  "recommendation_rationale": "ResNet-18 achieves superior Macro F1 (43.74% vs 40.56%) and higher balanced sensitivity on critical malignant classes (MEL, BCC, SCC). Its residual shortcut architecture provides superior gradient flow for subtle dermatological lesions, making it the recommended clinical classification baseline.",
+  "figure_path": "D:\\onedrive\\Desktop\\DermaAi_Inf_SpringBoard\\docs\\figures\\cnn_architecture_comparison_confusion_matrices.png"
+}

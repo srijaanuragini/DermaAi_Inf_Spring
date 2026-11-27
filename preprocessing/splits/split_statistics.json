@@ -1,0 +1,94 @@
+{
+  "dataset_name": "PAD-UFES-20",
+  "total_samples": 2298,
+  "unique_patients": 1373,
+  "annotation_audit": {
+    "has_lesion_masks": false,
+    "has_bounding_boxes": false,
+    "annotation_types": [
+      "image_level_diagnostic",
+      "biopsy_gold_standard",
+      "lesion_diameter_mm",
+      "clinical_metadata"
+    ]
+  },
+  "splits_summary": {
+    "train": {
+      "sample_count": 1609,
+      "percentage": 70.02,
+      "patient_count": 961
+    },
+    "val": {
+      "sample_count": 345,
+      "percentage": 15.01,
+      "patient_count": 206
+    },
+    "test": {
+      "sample_count": 344,
+      "percentage": 14.97,
+      "patient_count": 206
+    }
+  },
+  "class_breakdown": {
+    "BCC": {
+      "full_count": 845,
+      "full_pct": 36.77,
+      "train_count": 591,
+      "train_pct": 36.73,
+      "val_count": 127,
+      "val_pct": 36.81,
+      "test_count": 127,
+      "test_pct": 36.92
+    },
+    "ACK": {
+      "full_count": 730,
+      "full_pct": 31.77,
+      "train_count": 512,
+      "train_pct": 31.82,
+      "val_count": 110,
+      "val_pct": 31.88,
+      "test_count": 108,
+      "test_pct": 31.4
+    },
+    "NEV": {
+      "full_count": 244,
+      "full_pct": 10.62,
+      "train_count": 170,
+      "train_pct": 10.57,
+      "val_count": 36,
+      "val_pct": 10.43,
+      "test_count": 38,
+      "test_pct": 11.05
+    },
+    "SEK": {
+      "full_count": 235,
+      "full_pct": 10.23,
+      "train_count": 166,
+      "train_pct": 10.32,
+      "val_count": 35,
+      "val_pct": 10.14,
+      "test_count": 34,
+      "test_pct": 9.88
+    },
+    "SCC": {
+      "full_count": 192,
+      "full_pct": 8.36,
+      "train_count": 134,
+      "train_pct": 8.33,
+      "val_count": 29,
+      "val_pct": 8.41,
+      "test_count": 29,
+      "test_pct": 8.43
+    },
+    "MEL": {
+      "full_count": 52,
+      "full_pct": 2.26,
+      "train_count": 36,
+      "train_pct": 2.24,
+      "val_count": 8,
+      "val_pct": 2.32,
+      "test_count": 8,
+      "test_pct": 2.33
+    }
+  }
+}

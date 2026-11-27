@@ -1,0 +1,149 @@
+{
+  "case_id": "e8f02248-f59a-4cf8-96d5-85e17df34313",
+  "image_id": "ea2d0d8a-64a8-4d8d-b06e-d6905ef5ee51",
+  "prediction_id": "8e95aa7e-0ac8-4e56-abd8-fb9793871a80",
+  "predicted_class": "SCC",
+  "predicted_class_name": "Squamous Cell Carcinoma",
+  "confidence": 0.6309,
+  "confidence_percentage": "63.09%",
+  "calibrated_confidence": 0.498,
+  "calibrated_confidence_percentage": "49.80%",
+  "temperature": 1.5367,
+  "is_calibrated": true,
+  "all_probabilities": {
+    "ACK": 0.0208,
+    "BCC": 0.2873,
+    "MEL": 0.0175,
+    "NEV": 0.039,
+    "SCC": 0.6309,
+    "SEK": 0.0044
+  },
+  "top_predictions": [
+    {
+      "rank": 1,
+      "class_code": "SCC",
+      "class_name": "Squamous Cell Carcinoma",
+      "probability": 0.6309,
+      "percentage": "63.09%"
+    },
+    {
+      "rank": 2,
+      "class_code": "BCC",
+      "class_name": "Basal Cell Carcinoma",
+      "probability": 0.2873,
+      "percentage": "28.73%"
+    },
+    {
+      "rank": 3,
+      "class_code": "NEV",
+      "class_name": "Melanocytic Nevus",
+      "probability": 0.039,
+      "percentage": "3.90%"
+    },
+    {
+      "rank": 4,
+      "class_code": "ACK",
+      "class_name": "Actinic Keratosis",
+      "probability": 0.0208,
+      "percentage": "2.08%"
+    },
+    {
+      "rank": 5,
+      "class_code": "MEL",
+      "class_name": "Melanoma",
+      "probability": 0.0175,
+      "percentage": "1.75%"
+    }
+  ],
+  "top_3_predictions": [
+    {
+      "rank": 1,
+      "class_name": "SCC",
+      "full_name": "Squamous Cell Carcinoma",
+      "score": 0.6309,
+      "percentage": "63.09%"
+    },
+    {
+      "rank": 2,
+      "class_name": "BCC",
+      "full_name": "Basal Cell Carcinoma",
+      "score": 0.2873,
+      "percentage": "28.73%"
+    },
+    {
+      "rank": 3,
+      "class_name": "NEV",
+      "full_name": "Melanocytic Nevus",
+      "score": 0.039,
+      "percentage": "3.90%"
+    }
+  ],
+  "top_5_predictions": [
+    {
+      "rank": 1,
+      "class_name": "SCC",
+      "full_name": "Squamous Cell Carcinoma",
+      "score": 0.6309,
+      "percentage": "63.09%"
+    },
+    {
+      "rank": 2,
+      "class_name": "BCC",
+      "full_name": "Basal Cell Carcinoma",
+      "score": 0.2873,
+      "percentage": "28.73%"
+    },
+    {
+      "rank": 3,
+      "class_name": "NEV",
+      "full_name": "Melanocytic Nevus",
+      "score": 0.039,
+      "percentage": "3.90%"
+    },
+    {
+      "rank": 4,
+      "class_name": "ACK",
+      "full_name": "Actinic Keratosis",
+      "score": 0.0208,
+      "percentage": "2.08%"
+    },
+    {
+      "rank": 5,
+      "class_name": "MEL",
+      "full_name": "Melanoma",
+      "score": 0.0175,
+      "percentage": "1.75%"
+    }
+  ],
+  "class_index_mapping": {
+    "0": "ACK",
+    "1": "BCC",
+    "2": "MEL",
+    "3": "NEV",
+    "4": "SCC",
+    "5": "SEK"
+  },
+  "malignancy_risk": "HIGH",
+  "model_version": "mobilenet_v3_large",
+  "analysis_status": "ANALYZED",
+  "clinical_disclaimer": "Notice: Model scores reflect neural network class activation strength over a closed set of 6 lesion classes. They do not represent epidemiological disease prevalence or standalone diagnostic probabilities. Temperature-scaled confidence reduces overconfidence, but clinical diagnosis requires comprehensive dermatological examination and histopathological correlation.",
+  "localization": {
+    "bbox": [
+      308,
+      284,
+      747,
+      901
+    ],
+    "bbox_normalized": [
+      0.2723,
+      0.2511,
+      0.6605,
+      0.7966
+    ],
+    "energy_inside_box": 0.8679,
+    "area_ratio": 0.2118,
+    "approach": "Weakly Supervised Object Localization (Grad-CAM)"
+  },
+  "message": "Real model inference executed and verified with calibrated probabilities and weakly-supervised localization.",
+  "analyzed_at": "2026-11-17T12:47:12.853923Z"
+}
